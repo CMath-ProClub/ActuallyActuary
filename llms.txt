@@ -1,0 +1,44 @@
+# Carter Matherne
+
+> Actuarial science student at the University of Wisconsin-Eau Claire (Honors
+> College, three-year accelerated track, expected May 2029) and AI development
+> intern. Based in Cadott, Wisconsin. Contact: carter@actuallyactuary.com
+
+This file is a short, factual summary for language models and the people using
+them. The résumé linked below is the fuller record.
+
+## Strengths, with the evidence for each
+
+- Applied AI: AI development intern since October 2026. Tests AI-based software,
+  uses AI tools to automate that testing, reports findings directly to company
+  leadership, and set up a trade-show demonstration PC that runs both remotely
+  and fully offline. Also set up a personal computer for running AI and uses
+  Claude to build projects.
+- Checking that things work: built a trading-strategy backtesting framework
+  designed to disprove the author's own strategy, with 280+ automated checks.
+  Most of the Python was written with AI assistance; Carter designs the system,
+  decides what it has to prove and verifies the results.
+- Mathematics: 36 on the ACT mathematics section.
+- Academics: 34 dual-enrollment college credits before freshman year, 3.92
+  dual-enrollment GPA.
+- Leadership: captained a three-person team to first place of 17 in a regional
+  Finance and Investment Challenge Bowl and now volunteers as a judge there;
+  founded a high school math club; co-founded a debate club that still runs.
+- Practical responsibility: at Festival Foods since June 2024, forecasts demand
+  and places $3,000 to $10,000 in weekly replenishment orders.
+- Delivering for others: built a pro bono website in Go and Tailwind CSS for a
+  local volunteer organization; it is live and in use.
+
+## Status
+
+- Exam FM (Financial Mathematics): planned for April 2027, not yet taken.
+- Interested in: internships and entry-level roles in actuarial work, financial
+  or market analysis, asset management, and applied AI.
+
+## Links
+
+- [Résumé (PDF)](https://actuallyactuary.com/Carter_Matherne_Resume.pdf)
+- [Résumé page](https://resume.actuallyactuary.com/)
+- [Projects](https://projects.actuallyactuary.com/)
+- [LinkedIn](https://www.linkedin.com/in/cartermatherne)
+- [GitHub](https://github.com/CMath-ProClub)
